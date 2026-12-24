@@ -1,5 +1,5 @@
 
-name: SAFANDE Build
+name: Build SONINKE TEXT
 
 on:
   push:
@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   build:
-    name: Build SAFANDE
+    name: Build SONINKE TEXT
     runs-on: ubuntu-latest
 
     steps:
@@ -26,18 +26,17 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build application
         run: npm run build
 
-      - name: Upload build files
+      - name: Upload web build
         uses: actions/upload-artifact@v4
         with:
-          name: SAFANDE-Build
+          name: SONINKE-TEXT-Web-Build
           path: dist/
           if-no-files-found: error
           retention-days: 14
