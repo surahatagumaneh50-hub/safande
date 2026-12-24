@@ -1,0 +1,6 @@
+{
+  "name": "Soninke Text",
+  "description": "Multilingual writing studio, offline document manager, and native Android system keyboard for Soninke, English, French, Spanish, and Arabic by SG Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

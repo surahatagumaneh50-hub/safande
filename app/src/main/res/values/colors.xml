@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sg_sky_blue">#38BDF8</color>
+    <color name="sg_deep_pink">#FF1493</color>
+    <color name="sg_white">#FFFFFF</color>
+    <color name="sg_dark_navy">#101827</color>
+    <color name="sg_navy_surface">#162033</color>
+    <color name="sg_slate_muted">#94A3B8</color>
+</resources>
